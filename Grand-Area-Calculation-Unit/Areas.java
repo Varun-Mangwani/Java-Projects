@@ -93,6 +93,24 @@ class Areas{
 		float ans = 0.5F * (a + b) * h;
 		IO.println("Area Of Trapezium Is : " + ans);
 	}
+
+	public static void areaOfSemicircle()
+	{
+		IO.print("Enter Radius: ");
+		float radius = scan.nextFloat();
+
+		float ans = 0.5F * PI * radius * radius;
+		IO.println("Area Of Semicircle Is : " + ans);
+	}
+
+	public static void areaOfQuarterCircle()
+	{
+		IO.print("Enter Radius: ");
+		float radius = scan.nextFloat();
+
+		float ans = 0.25F * PI * radius * radius;
+		IO.println("Area Of Quarter Circle Is : " + ans);
+	}
 	
 	public static void main(String[] args)
 	{
@@ -105,6 +123,8 @@ class Areas{
 		IO.println("\t6.Equiletral Traingle");
 		IO.println("\t7.Rhombus");
 		IO.println("\t8.Trapezium");
+		IO.println("\t9.Semicircle");
+		IO.println("\t10.Quarter Circle");
 
 		IO.println();
 		IO.print("Enter The Choice:");
@@ -158,6 +178,19 @@ class Areas{
 			case 8:
 
 				areaOfTrapezium();
+
+
+				break;
+
+			case 9:
+
+				areaOfSemicircle();
+
+				break;
+
+			case 10:
+
+				areaOfQuarterCircle();
 
 				break;
 		}
