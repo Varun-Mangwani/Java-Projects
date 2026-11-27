@@ -60,7 +60,11 @@ class Areas{
 
     public static void areaOfEquilateralTraingle()
     {
-        IO.print("Enter ");
+        IO.print("Enter A: ");
+		float a = scan.nextFloat();
+
+		float ans = (1.732F / 4) * a * a;
+		IO.println("Area Of Equilateral Triangle Is : " + ans);
     }
 
     public static void areaOfRhombus()
@@ -86,6 +90,8 @@ class Areas{
 		IO.print("Enter H:");
 		float h = scan.nextFloat();	
 	
+		float ans = 0.5F * (a + b) * h;
+		IO.println("Area Of Trapezium Is : " + ans);
 	}
 	
 	public static void main(String[] args)
@@ -100,9 +106,8 @@ class Areas{
 		IO.println("\t7.Rhombus");
 		IO.println("\t8.Trapezium");
 
-
-		IO.print("Enter The Choice:");
 		IO.println();
+		IO.print("Enter The Choice:");
 		int choice = scan.nextInt();
 		
 		switch(choice)
@@ -149,7 +154,7 @@ class Areas{
 
 
 				break;
-				
+
 			case 8:
 
 				areaOfTrapezium();
