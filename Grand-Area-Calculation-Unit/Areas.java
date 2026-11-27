@@ -57,6 +57,36 @@ class Areas{
 		IO.println("Area OF Traingle Is " + ans);
 		
 	}
+
+    public static void areaOfEquilateralTraingle()
+    {
+        IO.print("Enter ");
+    }
+
+    public static void areaOfRhombus()
+    {
+        IO.print("Enter Diagnol-1: ");
+        float diagnol1 = scan.nextFloat();
+
+        IO.print("Enter Diagnol-2: ");
+        float diagnol2 = scan.nextFloat();
+
+        float ans = 0.5F * diagnol1 * diagnol2;
+        IO.println("Area Of Rhombus Is : " + ans);
+    }
+
+	public static void areaOfTrapezium()
+	{
+		IO.print("Enter A:");
+		float a = scan.nextFloat();
+
+		IO.print("Enter B:");
+		float b = scan.nextFloat();
+
+		IO.print("Enter H:");
+		float h = scan.nextFloat();	
+	
+	}
 	
 	public static void main(String[] args)
 	{
@@ -66,6 +96,11 @@ class Areas{
 		IO.println("\t3.Circle");
 		IO.println("\t4.Triangle");
 		IO.println("\t5.Parallelogram");
+		IO.println("\t6.Equiletral Traingle");
+		IO.println("\t7.Rhombus");
+		IO.println("\t8.Trapezium");
+
+
 		IO.print("Enter The Choice:");
 		IO.println();
 		int choice = scan.nextInt();
@@ -100,6 +135,25 @@ class Areas{
 			
 				areaOfParallelogram();
 			
+				break;
+			
+			case 6:
+
+				areaOfEquilateralTraingle();
+
+				break;
+
+			case 7:
+
+				areaOfRhombus();
+
+
+				break;
+				
+			case 8:
+
+				areaOfTrapezium();
+
 				break;
 		}
 		
