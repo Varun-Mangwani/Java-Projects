@@ -1,10 +1,12 @@
 import java.util.Scanner;
+import java.text.DecimalFormat;
 
 
 class Areas{
 	
 	static float PI = 3.147F;	
 	static Scanner scan = new Scanner(System.in);
+	static DecimalFormat th = new DecimalFormat("0.###");
 	
 	public static void areaOfSquare()
 	{
@@ -184,10 +186,113 @@ class Areas{
 		
 	}
 	
+	//pentagon= 1/4 × √(5(5 + 2√5)) × a²
+	
+	public static void areOfPentagon()
+	{
+		IO.print("Enter a: ");
+		double a = scan.nextDouble();
+		
+		double ans = 0.25 * Math.sqrt( 5 * (5 + 2 * Math.sqrt(5))) * Math.pow(5,2);
+		IO.println("Area Of Pentagon Is:" + th.format(ans));
+		
+	}
+	
+		
+//  Hexagon (Regular) = (3√3 / 2) × a²
+
+	public static void areaOfHexagon() 
+	{
+		IO.print("Enter a: ");
+		double a = scan.nextDouble();
+		
+		double ans = 3 * Math.sqrt(3) / 2 * Math.pow(a,2);
+		IO.println("Area Of Hexagon: " + th.format(ans));
+	}
+
+//  Heptagon (Regular) = (7a² / 4) × cot(π/7)
+
+	public static void areaOfHeptagon() 
+	{
+		double pi = 3.141592653589793;
+		
+		IO.print("Enter a: ");
+		double a = scan.nextDouble();
+		
+		double ans = (7 * Math.pow(a,2) / 4) * ( 1 / Math.tan(pi / 7));
+		IO.println("Area Of Heptagon: " + th.format(ans));
+		
+	}
+
+//  Octagon (Regular) = 2(1 + √2) × a²
+
+	public static void areaOfOctagon()
+	{
+		double a = scan.nextDouble();
+		
+		double ans = (2 * (1 / Math.sqrt(2)) * Math.pow(a,2));
+		
+		IO.println("Area Of Octagon Is: " + ans);
+		
+	}
+	
+
+// 10. Nonagon (Regular) = (9a² / 4) × cot(π/9)
+
+	public static void areaOfNonagon()
+	{
+		double pi = 3.141592653589793;
+		
+		IO.print("Enter a: ");
+		double a = scan.nextDouble();
+		
+		double ans = (9 * Math.pow(a,2) / 4) * ( 1 / Math.tan(pi / 9));
+		IO.println("Area Of Nanogon Is : " + ans);
+		
+	}
+
+// 11. Decagon (Regular) = (5a² / 2) × √(5 + 2√5)
+
+	public static void areaOfDecagon()
+	{
+			IO.print("Enter a: ");
+			double a = scan.nextDouble();
+		
+			double ans = (5 * Math.pow(a,2) / 2) * Math.sqrt(5 / 2 * Math.sqrt(5));
+			IO.println("\nArea Of Decagon: " + ans);
+	}
+	
+// 12. Regular Polygon = ½ × Perimeter × Apothem
+	public static void areaOfRegPolygon()
+	{
+		IO.print("Enter Side: ");
+		double side = scan.nextDouble();
+		IO.print("Enter n: ");
+		int n = scan.nextInt();
+
+// Perimeter
+		double perimeter = n * side;
+
+// Apothem
+		double apothem = side / (2 * Math.tan(Math.PI / n));
+
+// Area
+		double area = 0.5 * perimeter * apothem;
+
+		System.out.println("\nPerimeter: " + perimeter);
+		System.out.println("Apothem: " + apothem);
+		System.out.println("Area: " + area);
+	
+	}
+
+
+	
+	//Main Starts Here :
 	public static void main(String[] args)
 	{
-		IO.println("Select The Shape You Wanna Get Area Of:");
-		IO.println("\t1.Rectangle");
+		do{
+		IO.println("\n\nSelect The Shape You Wanna Get Area Of:");
+		IO.println("\t1.Rectangle \t\t21.Regular Polygon");
 		IO.println("\t2.Square");
 		IO.println("\t3.Circle");
 		IO.println("\t4.Triangle");
@@ -201,10 +306,20 @@ class Areas{
 		IO.println("\t12.Sector Of Circle");
 		IO.println("\t13.Annulus(Ring)");
 		IO.println("\t14.Kite");
+		IO.println("\t15.Pentagon");
+		IO.println("\t16.Hexagon");
+		IO.println("\t17.Heptagon");
+		IO.println("\t18.Octagon");
+		IO.println("\t19.Nonagon");
+		IO.println("\t20.Decagon");
+		IO.println("\t0.Exit");
+
 
 		IO.println();
 		IO.print("Enter The Choice:");
+		
 		int choice = scan.nextInt();
+		IO.println();
 		
 		switch(choice)
 		{
@@ -293,8 +408,59 @@ class Areas{
 				areaOfKite();
 				
 				break;
+			
+			case 15:
+			
+				areOfPentagon();
+				
+				break;
+				
+			case 16:
+			
+				areaOfHexagon();
+				
+				break;
+				
+			case 17:
+			
+				areaOfHeptagon();
+				
+				break;
+				
+			case 18: 
+			
+				areaOfOctagon();
+				
+				break;
+				
+			case 19:
+			
+				areaOfNonagon();
+				
+				break;
+				
+			case 20:
+			
+				areaOfDecagon();
+				
+				break;
+				
+			case 21:
+					
+					areaOfRegPolygon();
+					
+					break;
+			case 0:
+					
+					System.exit(0);
+					
+					break;
+					
+			default: 
+					IO.println("Not Available : Error Out Of Range Choice");
 		
 		}
+		}while(true);
 		
 	}
 }
