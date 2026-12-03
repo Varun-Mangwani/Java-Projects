@@ -5,8 +5,8 @@ class Parent {
     protected int range = 10;
 
     protected void looper(int a) {
-        for (int i = 0; i < range; i++) {
-            IO.println(i * a);
+        for (int i = 1; i <= range; i++) {
+            IO.println("\t\t " + a + " x " + i + " = " + (i * a));
         }
     }
 }
@@ -16,12 +16,12 @@ class Child extends Parent {
         IO.println("Range is " + range);
     }
 
-    void Table()
-    {
+    void Table() {
         Scanner scan = new Scanner(System.in);
         IO.print("Enter The Number For Table Generation: ");
         int num = scan.nextInt();
         looper(num);
+        IO.println();
     }
 }
 
