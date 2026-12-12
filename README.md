@@ -53,7 +53,7 @@ The projects are designed to help strengthen understanding of **core Java concep
 
 ---
 # Screenshots 
-**All Swing Components In One Frame  <a href="https://github.com/Varun-Mangwani/Java-Projects/blob/main/Swing%20Components/Components.java">**
+**All Swing Components In One Frame  <a href="https://github.com/Varun-Mangwani/Java-Projects/blob/main/Swing%20Components/Components.java">Repo</a>**
 <img src="./Screenshot_20261212_174935.png">
 ## ⭐ Support
 
